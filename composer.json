@@ -1,0 +1,39 @@
+{
+    "name": "se7enxweb/ezcurlgateway",
+    "description": "A cURL-based payment gateway base class for the Exponential web shop: transparent, secure credit card processing for gateways such as Authorize.Net (see ezauthorize).",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/ezcurlgateway",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "brookinsconsulting",
+            "homepage": "https://github.com/brookinsconsulting",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ezcurlgateway/issues",
+        "source": "https://github.com/se7enxweb/ezcurlgateway"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "ezcurlgateway",
+        "exponential-extension-name": "ezcurlgateway",
+        "ezpublish-legacy-extension-name": "ezcurlgateway"
+    }
+}

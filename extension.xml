@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ezcurlgateway">
+    <metadata>
+        <name>ezcurlgateway</name>
+        <version>0.0.0.1</version>
+        <status>approved</status>
+        <copyright>Copyright (C) 2001-2005 Brookins Consulting; Copyright (C) 2026 7x</copyright>
+        <license>GNU General Public License v2.0 (or any later version)</license>
+        <info_url>https://github.com/se7enxweb/ezcurlgateway</info_url>
+    </metadata>
+</extension>
